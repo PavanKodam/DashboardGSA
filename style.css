@@ -1,0 +1,529 @@
+*,
+::after,
+::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+html,body {
+    height:100%;
+    width:100%;
+}
+@property --deg {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+.w-full {
+    display:flex;
+    flex-direction:column;
+    width: 100%;
+    padding:24px;
+    gap:24px;
+}
+.main-div {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding-top:20px;
+    
+}
+.header-section {
+    
+    margin-top:20px;
+}
+.main-line {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 3px;
+}
+
+.main-line p {
+    font-weight: 700;
+}
+
+.container-div{
+    /* height: 380px; */
+    padding: 25px;
+    border: 0.1rem solid rgb(205, 205, 205);
+    
+    border-radius: 15px;
+}
+.container-div h5 {
+    display: flex;
+    text-align: right;
+    font-weight: 700;
+    font-size: medium;
+}
+/* @media (max-width:768px) {
+    .main-div {
+        padding: 10px;
+    }
+} */
+
+
+/* New CSS for data-circle */
+.data-circle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    height: 250px;
+    /* position: relative; */
+    top:10px;
+    
+
+}
+.data {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    
+
+}
+.data span {
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+    font-weight: 600;
+    min-width: 50px;
+    line-height: 1.5;
+    
+}
+.data span:first-child {
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: gray;
+    font-size: 20px;
+    font-weight: 450;
+}
+.data span:last-child {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    
+}
+.first-data span:nth-child(2) {
+    color: black;
+    font-size: 20px;
+}
+/* Circle CSS */
+.wrapper {  
+  width: 200px;
+  height: 200px;
+  /* rotate -90deg to move start from top → right */
+  transform: rotate(90deg);
+  display: flex;
+  justify-content: center;
+}
+.fill {
+  width: 184px;
+  height: 184px;
+  border-radius: 50%;
+  background: conic-gradient(
+      rgb(255, 255, 255) var(--deg),
+      rgb(75, 85, 99) var(--deg)
+  );
+  animation: fillAnim 2s ease-in-out forwards;
+  
+}
+
+@keyframes fillAnim {
+  from {
+      --deg: 360deg;
+  }
+  to {
+      --deg: 0deg;
+  }
+} 
+.main-circle {
+    width: 300px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.number {
+    position: absolute;
+    top:42%;
+    right:87%;
+    font-weight: 500;
+    font-size: 1rem;
+    color:rgb(103, 105, 107);
+    font-size: large;
+}
+.line {
+    height: 0.1rem;
+    width: 20px;
+    background-color: rgb(122, 124, 127);
+    position: absolute;
+   top: 50%;
+   right: 73%;
+    
+}
+.line2 {
+   height: 0.1rem;
+    width: 90px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+   top: 50%;
+   left: 53%;
+    
+}
+.line3 {
+    height: 0.1rem;
+    width: 20px;
+    background-color:rgb(184, 182, 182);
+    position: absolute;
+    top: 50%;
+    left: 84%;
+    
+} 
+.number2 {
+    position: absolute;
+    top:42%;
+    left:92%;
+    font-weight: 500;
+    font-size: 1rem;
+    color:rgb(205, 206, 207);
+    font-size: large;
+}
+
+
+/* css for progress bar */
+
+.progress-section  {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    
+}
+.progress-bar{
+    display:flex;
+    justify-content: space-between;
+    flex-direction: row;
+    color:oklch(44.6% .03 256.802);
+}
+ .white-bar { 
+    width: 100%;
+    height: 8px;
+    background-color: rgb(230, 230, 230);
+    border-radius: 4px;
+}
+.fill-bar {
+    width: 60%;
+    height: 8px;
+    background-color: rgb(75, 85, 99);
+    border-radius: 3px;
+    animation : fillBarAnim 0.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+    
+}
+
+@keyframes fillBarAnim {
+    from {
+        width: 65%;
+    }
+    to {
+        width: 60%;
+    }
+}
+
+/*  Responsive CSS */
+
+@media (max-width:640px) {
+    .header-section {
+        display: flex;
+        justify-content: center;
+        
+        margin: 0px;
+        font-weight: light;
+        padding-bottom:0px;
+    } 
+    
+    .fill {
+        width: 120px;
+        height: 120px;
+    }
+     .data-circle {
+        flex-direction: column;
+        gap: 20px;
+     }
+     .main-circle {
+        width:259px;
+       height:170px;
+
+     }
+    .wrapper {
+        width: 120px;
+        height: 120px;
+    }
+    .progress-bar span:first-child {
+        font-size: 0.9rem;
+    }
+    .container-div  {
+        padding: 24px;
+    } 
+    
+    .line3 {
+        position: absolute;
+        left: 74%;
+    }
+    .number2 {
+        position: absolute;
+        left: 82%;
+        top:36%;
+    }
+    .number {
+        position: absolute;
+        top: 37%;
+        right: 81%;
+    }
+
+}
+@media (max-width: 768px) {
+    .main-div {
+        padding: 0px;
+    }
+    .header-section {
+        justify-content: start;
+    }
+    .data-circle {
+        height: 280px;
+        flex-direction: column;
+        gap: 24px;
+        margin-top: 5px;
+     }
+     /* .container-div {
+        height:440px;
+     } */
+    .progress-section {
+        margin-top: 40px;
+    } 
+    .data span:first-child {
+        font-size: 0.875rem;
+    }
+
+}
+
+/* css responsive completed for 1 container  */
+
+/*css of 2nd div(section)   FILTERS*/
+.second-container {
+    
+    border: 0.1rem solid rgb(205, 205, 205);
+    border-radius: 15px;
+}
+h2 {
+    font-weight: 700;
+    font-size:inherit;
+    padding:24px 24px 0px 24px;
+}
+.k1 {
+    color:#364153;
+}
+.filters-section {
+    padding: 20px 16px 20px 16px;
+}
+
+.typing {
+    width:100%;
+    padding:10px 6px 10px 6px;
+    border: 1px solid rgb(230, 230, 230);
+    border-radius: 5px;
+    box-shadow:0px 0px 2px 0.3px rgb(230, 230, 230);
+}
+.text {
+    color:#99a1af;
+    font-size:11px;
+    margin-top: 4px;
+    
+}
+.enter{
+    background:#f6f3f4;
+    padding:2px 4px 2px 4px ;
+    padding-inline: 4px;
+    border-radius: 4px;
+}
+.keywords {
+    margin-bottom: 20px;
+}
+.NAICS {
+    color:#364153;
+    font-weight: 500;
+    
+}
+.main-button {
+    margin-top: 4px;
+}
+.naics-btn {
+    width:100%;
+    height:41px;
+    padding:8px 40px 8px 12px;
+    text-align:left;
+    border-radius:8px;
+    border:1px solid #0000001a;
+    font-size: 1rem;
+    font-weight: 500;
+    font-family: inherit;
+    /* transition: border-color .25s;  */
+    line-height:1.42857;
+}
+.btn1 {
+    margin-top:8px;
+    padding:0px 24px 0px 8px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    gap:10px;
+}
+.Save-Preset svg {
+    height:18px;
+    width:18px;
+}
+.Save-Preset {
+    background-color:black;
+    color:white;
+   width:100%;
+   display:flex;
+   justify-content:center;
+   align-items:center;
+   border-radius:10px;
+   font-weight:500;
+   font-size:1rem;
+   gap:8px;
+   height:40px;
+
+}
+.load-preset {
+    text-decoration:underline;
+    background: none;
+    border: 1px solid transparent;
+    cursor:pointer;
+    padding: 8px 0px 8px 0px;
+    border-radius:8px;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+    width:100%; 
+    color:#364153;
+    transition: border-color 0.3s ease;
+
+}
+
+.Filtering-section {
+    margin-top:16px;
+    padding-top:16px;
+    padding-bottom:16px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding-block:16px;
+    gap:8px;
+    height:52px;
+}
+.Filtering-section p{
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:#364153;
+    height:20px;
+
+}    
+.Filtering-section svg:first-child {
+    height:16px;
+    width:24px;
+}
+.Filtering-section svg:last-child {
+    height:16px;
+    width:16px;
+}
+hr {
+    background-color:#ebe6e7;
+    height:1px;
+    border-style:solid;
+    
+    border:none;
+}
+.load-preset:hover {
+    border-color:blue;
+    
+
+} 
+.Save-Preset:hover {
+    background-color:rgb(112, 110, 110);
+    border:none;
+   
+}
+.Filtering-section:hover {
+    background-color:rgb(226,235,243);
+}
+
+@media(min-width:768px) {
+    .btn1 {
+        display:flex;
+        flex-direction:row;
+        
+        justify-content:end;
+    }
+    .Save-Preset {
+        width:140px;
+        
+    }
+    .load-preset {
+        width:90px;
+    }
+}
+
+
+
+/* Responsive CSS for 3rd container */
+.first-container {
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:16px;
+}
+
+.Clearall{
+    border: none;
+    background: none;
+    font-size: 2rem;
+}
+.table-section{
+    width:100%;
+    overflow-x:auto;
+
+}
+table{
+    display: table;
+    border-collapse: collapse;
+    width:100%;
+}
+thead {
+    /* text-align: left; */
+    background-color:red;
+    /* color:oklch(44.6% .03 256.802); */
+    /* font-size:.875rem; */
+    /* line-height:1.42857; */
+    width:100%;
+    height:5rem;
+}
+
+

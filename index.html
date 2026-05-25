@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task</title>
+    <link href="./style.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <div class="w-full">
+      <div class="main-div">
+        <header class="header-section">
+          <div class="main-line">
+            <i data-lucide="codepen"></i>
+            <p>GSA</p>
+          </div>
+        </header>
+        <section class="container-div">
+          <h5>Dashboard Summary</h5>
+          <div class="container-section">
+            <div class="data-circle">
+              <span class="data">
+                <span class="first-data">
+                  <span>Draf</span>
+                  <span>0</span>
+                </span>
+                <span>
+                  <span>Ready</span>
+                  <span>1</span>
+                </span>
+                <span>
+                  <span>submitted</span>
+                  <span>0</span>
+                </span>
+                <span>
+                  <span>Awarded</span>
+                  <span>0</span>
+                </span>
+                <span>
+                  <span>Lost</span>
+                  <span>0</span>
+                </span>
+              </span>
+              <div class="main-circle">
+                <div class="number">1</div>
+                <div class="line"></div>
+                <div class="wrapper">
+                  <div class="fill"></div>
+                </div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+                <div class="number2">0</div>
+              </div>
+            </div>
+            <div class="progress-section">
+              <div class="progress-bar">
+                <span>Average % Complete</span>
+                <span>60% </span>
+              </div>
+              <div class="white-bar">
+                <div class="fill-bar"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+      <!-- main div end   -->
+      <!-- second container start here -->
+
+      <div class="second-container">
+        <h2>Filters Section</h2>
+        <div class="filters-section">
+          <div class="keywords">
+            <label class="k1" for="keywords">Keywords</label>
+            <div class="input-box">
+              <input
+                type="text"
+                class="typing"
+                id="keywords"
+                placeholder="Type and press Enter"
+              />
+            </div>
+            <div class="text">
+              press
+              <label class="enter" for="enter">Enter</label>
+              to add keywords
+            </div>
+          </div>
+          <div class="naics-section">
+            <label class="NAICS" for="NAICS">NAICS</label>
+            <div class="main-button">
+              <select class="naics-btn">
+                <option>541512</option>
+                <option>541519</option>
+                <option>541511</option>
+                <option>517311</option>
+                <option>541513</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <!-- filter section end here -->
+        <hr />
+        <div class="btn1">
+          <button class="Save-Preset">
+            <i data-lucide="calendar-clock"></i>
+            <p>Save Preset</p>
+          </button>
+          <button class="load-preset">Load Preset</button>
+        </div>
+        <div class="Filtering-section">
+          <i data-lucide="list-filter"></i>
+          <p>More Filters</p>
+          <i data-lucide="chevron-down"></i>
+        </div>
+      </div>
+
+      <!--   second container end here
+  third container start here-->
+      <section class="third-section">
+
+        <div class="first-container">
+          <div class="showing-filters">
+            <span> showing</span>
+            <span style="font-weight: 600;">1</span>
+            <span>filtered results</span>
+          </div>
+          <div class="Clearall">
+            <button>Clear all</button>
+
+          </div>
+        </div>
+        <div class="table-section">
+          <table class="table-data">
+            <thead>
+              <tr>
+                <th>Title</th>
+                <th>Agency</th>
+                <th>NAICS</th>
+                <th>Set Aside</th>
+                <th>Due Date</th>
+                <th>Status</th>
+                <th>complete</th>
+                <th>Fit Score</th>
+              </tr>
+            </thead>
+            <hr>
+            <tbody>
+              <tr>
+                <td>
+                  Cloud Migration and Security Hardening
+                </td>
+                <td>
+                  UDSA
+                </td>
+                <td>
+                  541512
+                </td> 
+                <td>
+                  SB
+                </td>
+                <td>
+                  2 months left 
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="./index.js"></script>
+  </body>
+</html>
